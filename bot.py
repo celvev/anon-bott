@@ -40,7 +40,7 @@ def init_db():
         )
         """
     )
-    conn.execute(
+    conn.execute( 
         """
         CREATE TABLE IF NOT EXISTS messages (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -128,8 +128,7 @@ async def cmd_start(message: Message):
         return
 
     await message.answer(
-        "Привет! Напиши мне что-нибудь, и я анонимно передам это администратору. "
-        "Он не увидит твоё имя в самом сообщении, но при желании сможет тебе ответить."
+        "пиши что хочешь я передам это анонимно"
     )
 
 
